@@ -1,0 +1,36 @@
+{
+  "repo": "Lenovo-IdeaPad-AMD-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Laptop",
+  "display_name": "Lenovo IdeaPad AMD",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Lenovo IdeaPad AMD (2 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "amd",
+    "lenovo",
+    "ideapad"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/AMD/Lenovo/IdeaPad/15 ALC7",
+      "slug": "lenovo-ideapad-15-alc7-efi",
+      "title_en": "Lenovo IdeaPad 15 ALC7 Ryzen",
+      "folder": "Lenovo-IdeaPad-15-ALC7-Ryzen",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/AMD/Lenovo/IdeaPad/Gaming 3 15ACH6",
+      "slug": "lenovo-ideapad-gaming-3-15ach6-efi",
+      "title_en": "Lenovo IdeaPad Gaming 3 15ACH6",
+      "folder": "Lenovo-IdeaPad-Gaming-3-15ACH6",
+      "version": "1.0.8"
+    }
+  ]
+}
