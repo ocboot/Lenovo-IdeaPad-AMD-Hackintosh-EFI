@@ -17,8 +17,8 @@
 
 ## Supported Models
 
-- **Lenovo IdeaPad 15 ALC7 Ryzen** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-15-ALC7-Ryzen-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-15-alc7-efi/)
-- **Lenovo IdeaPad Gaming 3 15ACH6** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-Gaming-3-15ACH6-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-gaming-3-15ach6-efi/)
+- **Lenovo IdeaPad 15 ALC7 Ryzen** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-15-ALC7-Ryzen-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-15-alc7-hackintosh-efi/)
+- **Lenovo IdeaPad Gaming 3 15ACH6** — [EFI Download](https://github.com/ocboot/Lenovo-IdeaPad-AMD-Hackintosh-EFI/releases/download/latest/Lenovo-IdeaPad-Gaming-3-15ACH6-EFI.7z) · [Details](https://ocboot.com/lenovo-ideapad-gaming-3-15ach6-hackintosh-efi/)
 
 ## Installation Guide
 
